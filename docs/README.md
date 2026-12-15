@@ -54,4 +54,4 @@ npm test
 npm run build
 ```
 
-Per approfondire la personalizzazione dei file JSON, il funzionamento interno e l'installazione su **Android** e **iPhone**, consulta il [Manuale di Sviluppo](docs/MANUALE_SVILUPPO.md).
+Per approfondire la personalizzazione dei file JSON, il funzionamento interno e l'installazione su **Android** e **iPhone**, consulta il [Manuale di Sviluppo](./MANUALE_SVILUPPO.md).

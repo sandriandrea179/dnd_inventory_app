@@ -1,0 +1,12 @@
+# Dipendenze e build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Log e file temporanei
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db

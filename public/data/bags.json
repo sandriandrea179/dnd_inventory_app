@@ -1,0 +1,62 @@
+[
+  {
+    "id": "zaino_base",
+    "name": "Zaino da Avventuriero",
+    "description": "Lo zaino standard di ogni avventuriero. Capiente, robusto e organizzato a scomparti.",
+    "width": 6,
+    "height": 5,
+    "isDefault": true,
+    "icon": "backpack",
+    "color": "#8b6239"
+  },
+  {
+    "id": "borsa_conservante",
+    "name": "Borsa Conservante",
+    "description": "Oggetto meraviglioso non comune. Il suo spazio extradimensionale interno offre moltissimi slot aggiuntivi mantenendo un peso esterno fisso.",
+    "width": 6,
+    "height": 8,
+    "isDefault": false,
+    "icon": "sparkles",
+    "color": "#6d4aff"
+  },
+  {
+    "id": "bandoliera_pozioni",
+    "name": "Bandoliera per Pozioni",
+    "description": "Tracolla in cuoio con alloggiamenti imbottiti per tenere fiale e consumabili a portata di mano.",
+    "width": 6,
+    "height": 2,
+    "isDefault": false,
+    "icon": "flask",
+    "color": "#c93b52"
+  },
+  {
+    "id": "bisaccia_cintura",
+    "name": "Bisaccia da Cintura",
+    "description": "Piccolo borsello agganciato alla cintura, ideale per monete, chiavi, gemme e piccoli attrezzi.",
+    "width": 4,
+    "height": 2,
+    "isDefault": false,
+    "icon": "briefcase",
+    "color": "#b8862d"
+  },
+  {
+    "id": "custodia_pergamene",
+    "name": "Custodia per Pergamene e Mappe",
+    "description": "Tubo rigido impermeabile per proteggere pergamene magiche, mappe e documenti preziosi.",
+    "width": 5,
+    "height": 2,
+    "isDefault": false,
+    "icon": "scroll",
+    "color": "#3d8577"
+  },
+  {
+    "id": "zaino_da_viaggio_rinforzato",
+    "name": "Sacco da Campo Rinforzato",
+    "description": "Sacca aggiuntiva legata sopra lo zaino principale per trasportare attrezzatura ingombrante.",
+    "width": 6,
+    "height": 3,
+    "isDefault": false,
+    "icon": "package",
+    "color": "#587343"
+  }
+]

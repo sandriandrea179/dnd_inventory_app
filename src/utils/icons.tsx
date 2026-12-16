@@ -64,6 +64,38 @@ const ICON_MAP: Record<string, React.ComponentType<{ size?: number; className?: 
 
 export const AVAILABLE_ICON_KEYS = Object.keys(ICON_MAP);
 
+export const ICON_LABELS: Record<string, string> = {
+  sword: 'Spada / Pugnale',
+  swords: 'Spade incrociate',
+  axe: 'Ascia',
+  bow: 'Arco',
+  target: 'Bersaglio / Frecce',
+  wand: 'Bacchetta / Bastone',
+  shield: 'Scudo',
+  'shield-alert': 'Scudo / Armatura pesante',
+  shirt: 'Armatura / Veste',
+  crown: 'Elmo / Corona',
+  flask: 'Pozione / Fiala',
+  droplets: 'Otre / Fiala liquida',
+  flame: 'Torcia / Fiamma',
+  utensils: 'Razioni / Cibo',
+  link: 'Corda / Catena',
+  anchor: 'Rampino / Ancora',
+  lamp: 'Lanterna',
+  tent: 'Tenda / Giaciglio',
+  wrench: 'Attrezzi / Leva',
+  key: 'Chiave / Grimaldelli',
+  'heart-pulse': 'Kit guaritore',
+  book: 'Libro / Tomo',
+  sparkles: 'Oggetto magico',
+  scroll: 'Pergamena / Mappa',
+  gem: 'Gemma / Gioiello',
+  coins: 'Monete / Tesoro',
+  backpack: 'Zaino',
+  briefcase: 'Bisaccia / Borsa',
+  package: 'Pacco / Oggetto generico',
+};
+
 export function ItemIcon({
   name,
   size = 20,

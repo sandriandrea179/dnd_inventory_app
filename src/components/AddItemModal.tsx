@@ -1,9 +1,10 @@
 import React, { useMemo, useState } from 'react';
 import { Plus, Search, Sparkles, X } from 'lucide-react';
 import type { CharacterContainer, ItemCatalogEntry } from '../types/inventory';
-import { AVAILABLE_ICON_KEYS, ItemIcon } from '../utils/icons';
+import { AVAILABLE_ICON_KEYS, ICON_LABELS, ItemIcon } from '../utils/icons';
 import { CATEGORY_LABELS } from '../utils/storage';
 import { createId } from '../utils/gridEngine';
+import { NumberInput } from './NumberInput';
 
 interface AddItemModalProps {
   catalog: ItemCatalogEntry[];
@@ -106,7 +107,7 @@ export function AddItemModal({
               onClick={() => setTab('custom')}
             >
               <Sparkles size={12} style={{ marginRight: 4, verticalAlign: 'middle' }} />
-              Oggetto Personalizzato
+              Oggetto personalizzato
             </button>
           </div>
 
@@ -230,7 +231,7 @@ export function AddItemModal({
             >
               <div className="field-group">
                 <label className="field-label" htmlFor="custom-name">
-                  Nome Oggetto *
+                  Nome oggetto *
                 </label>
                 <input
                   id="custom-name"
@@ -281,28 +282,26 @@ export function AddItemModal({
                   <label className="field-label" htmlFor="custom-w">
                     Larghezza (slot)
                   </label>
-                  <input
+                  <NumberInput
                     id="custom-w"
-                    type="number"
                     min={1}
                     max={6}
-                    className="input"
+                    fallback={1}
                     value={customWidth}
-                    onChange={(e) => setCustomWidth(Number(e.target.value) || 1)}
+                    onChange={setCustomWidth}
                   />
                 </div>
                 <div className="field-group">
                   <label className="field-label" htmlFor="custom-h">
                     Altezza (slot)
                   </label>
-                  <input
+                  <NumberInput
                     id="custom-h"
-                    type="number"
                     min={1}
                     max={6}
-                    className="input"
+                    fallback={1}
                     value={customHeight}
-                    onChange={(e) => setCustomHeight(Number(e.target.value) || 1)}
+                    onChange={setCustomHeight}
                   />
                 </div>
               </div>
@@ -312,18 +311,30 @@ export function AddItemModal({
                   <label className="field-label" htmlFor="custom-icon">
                     Icona
                   </label>
-                  <select
-                    id="custom-icon"
-                    className="select"
-                    value={customIcon}
-                    onChange={(e) => setCustomIcon(e.target.value)}
-                  >
-                    {AVAILABLE_ICON_KEYS.map((key) => (
-                      <option key={key} value={key}>
-                        {key}
-                      </option>
-                    ))}
-                  </select>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                    <div
+                      className="container-icon-box"
+                      style={{
+                        backgroundColor: 'rgba(155, 107, 255, 0.2)',
+                        color: '#b794ff',
+                        borderColor: 'rgba(155, 107, 255, 0.45)',
+                      }}
+                    >
+                      <ItemIcon name={customIcon} size={18} />
+                    </div>
+                    <select
+                      id="custom-icon"
+                      className="select"
+                      value={customIcon}
+                      onChange={(e) => setCustomIcon(e.target.value)}
+                    >
+                      {AVAILABLE_ICON_KEYS.map((key) => (
+                        <option key={key} value={key}>
+                          {ICON_LABELS[key] ?? key}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
                 </div>
                 <div className="field-group">
                   <label className="field-label" htmlFor="custom-stack">
@@ -346,14 +357,13 @@ export function AddItemModal({
                   <label className="field-label" htmlFor="custom-max-stack">
                     Quantità massima per pila
                   </label>
-                  <input
+                  <NumberInput
                     id="custom-max-stack"
-                    type="number"
                     min={2}
                     max={999}
-                    className="input"
+                    fallback={10}
                     value={customMaxStack}
-                    onChange={(e) => setCustomMaxStack(Number(e.target.value) || 10)}
+                    onChange={setCustomMaxStack}
                   />
                 </div>
               )}

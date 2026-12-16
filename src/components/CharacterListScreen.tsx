@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import type { BagConfigEntry, Character, ItemCatalogEntry } from '../types/inventory';
 import { AVATAR_COLORS, createCharacter } from '../utils/storage';
+import { NumberInput } from './NumberInput';
 
 interface CharacterListScreenProps {
   characters: Character[];
@@ -322,14 +323,13 @@ export function CharacterListScreen({
                   <label className="field-label" htmlFor="char-level">
                     Livello
                   </label>
-                  <input
+                  <NumberInput
                     id="char-level"
-                    type="number"
                     min={1}
                     max={20}
-                    className="input"
+                    fallback={1}
                     value={level}
-                    onChange={(e) => setLevel(Number(e.target.value) || 1)}
+                    onChange={setLevel}
                   />
                 </div>
                 <div className="field-group">

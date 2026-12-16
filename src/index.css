@@ -587,6 +587,7 @@ button:disabled {
 }
 
 .modal-header {
+  flex-shrink: 0;
   padding: 14px 16px;
   border-bottom: 1px solid var(--border-subtle);
   display: flex;
@@ -602,11 +603,17 @@ button:disabled {
 }
 
 .modal-body {
+  flex: 1;
+  min-height: 0;
   padding: 14px 16px calc(18px + var(--safe-bottom));
   overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 14px;
+}
+
+.modal-body > * {
+  flex-shrink: 0;
 }
 
 .field-group {
@@ -647,12 +654,16 @@ button:disabled {
 
 .chips-row {
   display: flex;
+  flex-shrink: 0;
+  align-items: center;
   gap: 6px;
   overflow-x: auto;
-  padding-bottom: 4px;
+  -webkit-overflow-scrolling: touch;
+  padding: 2px 0 6px;
 }
 
 .chip {
+  flex-shrink: 0;
   padding: 6px 11px;
   border-radius: 999px;
   font-size: 0.78rem;

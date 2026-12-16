@@ -38,7 +38,8 @@ DnD Inventory App/
 │   │   ├── CharacterListScreen.tsx  # Home multi-personaggio + backup JSON
 │   │   ├── InventoryGrid.tsx        # Singola griglia contenitore e rendering oggetti
 │   │   ├── InventoryScreen.tsx      # Pagina inventario, drag touch, rotazione e dock
-│   │   └── ItemDetailModal.tsx      # Card oggetto: descrizione, pila, note, azioni
+│   │   ├── ItemDetailModal.tsx      # Card oggetto: descrizione, pila, note, azioni
+│   │   └── NumberInput.tsx          # Input numerico mobile-friendly senza reset su campo vuoto
 │   ├── types/
 │   │   └── inventory.ts             # Interfacce TypeScript del dominio
 │   ├── utils/

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dnd-inventory-v2';
+const CACHE_NAME = 'dnd-inventory-v3';
 const CORE_ASSETS = [
   '/',
   '/index.html',
